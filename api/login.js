@@ -46,7 +46,7 @@ export default async function handler(req, res) {
       permissions: {
         base: cliente.base || false,
         limp: cliente.limp || false,
-        leg:  cliente.leg  || false,
+        leg:  !!(cliente.base || cliente.leg),
         form: cliente.form || false
       },
       nome: primeiroNome(cliente.nome)

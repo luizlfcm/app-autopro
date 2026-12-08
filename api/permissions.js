@@ -34,7 +34,7 @@ export default async function handler(req, res) {
     return res.json({
       base: perms.base || false,
       limp: perms.limp || false,
-      leg:  perms.leg  || false,
+      leg:  !!(perms.base || perms.leg),
       form: perms.form || false
     });
 

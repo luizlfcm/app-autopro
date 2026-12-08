@@ -11,7 +11,7 @@ import path from 'path';
 const FILES = {
   base: { file: 'guia-autopro.pdf', name: 'Formula-Auto-Pro-80-Formulas.pdf' },
   limp: { file: 'guia-limpeza.pdf', name: '50-Formulas-de-Limpeza.pdf' },
-  leg: { file: 'guia-legalizacao.pdf', name: 'Guia-de-Legalizacao.pdf' },
+  leg: { file: 'guia-legalizacao.pdf', name: "Guia-de-Legalizacao-Auto-Pro-2026-2027.pdf" },
 };
 
 const ADMIN_TOKEN = 'ADMIN_FAP_2024';
@@ -55,7 +55,7 @@ export default async function handler(req, res) {
         }
 
         const cliente = JSON.parse(data.result);
-        if (!cliente[produto]) {
+        if (!cliente[produto] && !(produto === 'leg' && cliente.base)) {
           return res.status(403).json({ error: 'Este produto não está liberado para este email' });
         }
       } catch (err) {
