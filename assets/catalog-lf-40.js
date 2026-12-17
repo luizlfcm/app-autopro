@@ -96,10 +96,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Validar pH e ausência de ataque em pedra natural; evitar ácidos. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -217,10 +220,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Testar resíduos e compatibilidade com acabamentos polidos. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -315,10 +321,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Priorizar secagem sem resíduo e risco de escorregamento. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1,50–5/L; revenda R$ 5–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -423,10 +432,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Testar estabilidade das emulsões, marcas e compatibilidade com acabamentos. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -496,23 +508,10 @@ const AP_LF_40=[
       ]
     ],
     "prep": [
-      "Adicione 70 L de água deionizada",
-      "Acrescente o propilenoglicol",
-      "Adicione o neutralizador de odores",
-      "Em separado misture fragrância com solubilizante",
-      "Adicione essa mistura ao tanque",
-      "Acrescente o álcool lentamente",
-      "Coloque conservante e corante",
-      "Complete até 100 L"
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
-    "dil": [
-      [
-        "Uso direto",
-        "Puro",
-        "Borrifar no ambiente"
-      ]
-    ],
-    "app": "Borrifar no ambiente a 1 metro de distância de superfícies. Não aplicar direto em tecidos ou objetos eletrônicos.",
+    "dil": [],
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Não borrifar em chama — produto com álcool",
       "Não aplicar diretamente em alimentos",
@@ -528,10 +527,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
-      "status": "reference",
-      "quality": "Definir neutralização de odor versus mascaramento; verificar inflamabilidade. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "revision": "2026-12-17-r2",
+      "status": "restricted",
+      "quality": "Definir neutralização de odor versus mascaramento; verificar inflamabilidade. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto. Confirmar balanço de lote, compatibilidade e/ou riscos específicos antes da fabricação.",
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -630,10 +632,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Não pulverizar diretamente equipamentos; testar revestimentos ópticos e plásticos. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -736,10 +741,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Não alegar desinfecção sem comprovação; testar solidez de cor, ventilação e secagem. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -805,10 +813,10 @@ const AP_LF_40=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Apenas com a grelha COMPLETAMENTE FRIA",
       "Luvas obrigatórias — produto forte",
@@ -826,11 +834,13 @@ const AP_LF_40=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–7/L; revenda R$ 8–25/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Avaliar corrosividade, enxágue e uso em contato alimentar; não aplicar em alumínio sem avaliação. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
       "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–7/L; revenda R$ 8–25/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -908,31 +918,10 @@ const AP_LF_40=[
       ]
     ],
     "prep": [
-      "Adicione 62 L de água",
-      "Dissolva o ácido cítrico e sulfâmico",
-      "Adicione o tensoativo e o butil glicol",
-      "Coloque o álcool e o hidrotropo",
-      "Adicione conservante e fragrância aquática",
-      "Corante e complete até 100 L"
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
-    "dil": [
-      [
-        "Calcário leve",
-        "1:5",
-        "200 ml em 1 L"
-      ],
-      [
-        "Calcário e óleo",
-        "1:2",
-        "500 ml em 1 L"
-      ],
-      [
-        "Severo",
-        "Puro",
-        "Com teste e proteção"
-      ]
-    ],
-    "app": "Aplicar fora da piscina ou drenar para trabalhar. Aguardar, esfregar com escova macia e enxaguar.",
+    "dil": [],
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Produto ácido — luvas e óculos",
       "NUNCA jogar o produto diretamente dentro da piscina",
@@ -948,10 +937,13 @@ const AP_LF_40=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–7/L; revenda R$ 8–25/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
-      "status": "reference",
-      "quality": "Distinguir limpeza de borda de tratamento de água; não misturar com produtos de piscina. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–7/L; revenda R$ 8–25/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "revision": "2026-12-17-r2",
+      "status": "restricted",
+      "quality": "Distinguir limpeza de borda de tratamento de água; não misturar com produtos de piscina. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto. Confirmar balanço de lote, compatibilidade e/ou riscos específicos antes da fabricação.",
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–7/L; revenda R$ 8–25/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -1039,11 +1031,13 @@ const AP_LF_40=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 3–8/kg; revenda R$ 8–20/kg. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Solventes e/ou alcalinidade podem atacar revestimentos; avaliar inflamabilidade, ventilação e materiais; uso profissional. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
       "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 3–8/kg; revenda R$ 8–20/kg. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   }
 ];
