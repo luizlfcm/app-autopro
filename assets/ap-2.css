@@ -93,3 +93,6 @@ button:focus-visible,a:focus-visible,[role=button]:focus-visible,input:focus-vis
 @media(min-width:720px){.v3-cats{grid-template-columns:repeat(3,minmax(0,1fr))}.v3-quick{grid-template-columns:repeat(6,minmax(0,1fr))}.v3-hero{padding:35px}}
 @media(max-width:360px){.v3-hero{padding:21px 15px}.v3-quick{grid-template-columns:repeat(2,minmax(0,1fr))}.v3-cat{padding:10px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important}}
+
+/* Mandatory pilot batch guidance */
+.v3-pilot-notice{margin:12px 15px;padding:15px 16px;border:1px solid #c68d36;border-left:4px solid #f0ab43;border-radius:12px;background:var(--card);color:var(--txt)}.v3-pilot-notice strong{display:block;font-size:14px;color:var(--txt);margin-bottom:6px}.v3-pilot-notice p{margin:0;line-height:1.55;font-size:13px;color:var(--mut)}
