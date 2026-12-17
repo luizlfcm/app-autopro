@@ -96,3 +96,6 @@ button:focus-visible,a:focus-visible,[role=button]:focus-visible,input:focus-vis
 
 /* Mandatory pilot batch guidance */
 .v3-pilot-notice{margin:12px 15px;padding:15px 16px;border:1px solid #c68d36;border-left:4px solid #f0ab43;border-radius:12px;background:var(--card);color:var(--txt)}.v3-pilot-notice strong{display:block;font-size:14px;color:var(--txt);margin-bottom:6px}.v3-pilot-notice p{margin:0;line-height:1.55;font-size:13px;color:var(--mut)}
+
+/* R2 review preview */
+.v3-review-banner{margin:8px 14px;padding:9px 12px;border-radius:10px;border:1px solid #c88d38;background:#fff3d9;color:#573309;font-size:12px;font-weight:700;line-height:1.4;text-align:center}.v3-pad label input[data-v3-density-mass]{display:block;width:100%;margin:5px 0}.v3-pad output{display:block;font-size:13px;color:var(--mut);margin-bottom:12px}.ap-panel textarea[data-v3-review-note]{width:100%;max-width:100%}.ap-panel select[data-v3-review]{width:100%}
