@@ -99,3 +99,12 @@ button:focus-visible,a:focus-visible,[role=button]:focus-visible,input:focus-vis
 
 /* R2 review preview */
 .v3-review-banner{margin:8px 14px;padding:9px 12px;border-radius:10px;border:1px solid #c88d38;background:#fff3d9;color:#573309;font-size:12px;font-weight:700;line-height:1.4;text-align:center}.v3-pad label input[data-v3-density-mass]{display:block;width:100%;margin:5px 0}.v3-pad output{display:block;font-size:13px;color:var(--mut);margin-bottom:12px}.ap-panel textarea[data-v3-review-note]{width:100%;max-width:100%}.ap-panel select[data-v3-review]{width:100%}
+
+/* Categories belong to each course, never the shared home. */
+#main .cg:has(.v3-course-category){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#main .v3-course-category{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:7px;min-height:128px;padding:15px;border-radius:17px;border:1px solid var(--brd);background:var(--card);box-shadow:0 4px 16px #00000012;text-align:left;cursor:pointer}
+#main .v3-course-category .ci{font-size:32px;line-height:1.15;align-self:flex-end}
+#main .v3-course-category .cn{font-size:14px;font-weight:750;color:var(--txt)}
+#main .v3-course-category .ck{font-size:12px;color:var(--mut)}
+@media(min-width:720px){#main .cg:has(.v3-course-category){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:360px){#main .v3-course-category{padding:12px;min-height:110px}}
