@@ -298,26 +298,10 @@ const AP_LF_0=[
       ]
     ],
     "prep": [
-      "Adicione 60 L de água.",
-      "Dissolva o EDTA em água morna e adicione.",
-      "Adicione tensoativo e lauril.",
-      "Coloque o butil glicol.",
-      "Dissolva o percarbonato por último, com agitação lenta, e envase logo (usar tampa com respiro).",
-      "Conservante e fragrância; complete até 100 L."
+      "Procedimento reservado à revisão técnica. Consulte o suporte antes de fabricar."
     ],
-    "dil": [
-      [
-        "Aplicação na mancha",
-        "Puro",
-        "Aguardar 5 a 15 min antes de lavar"
-      ],
-      [
-        "Lavagem reforçada",
-        "1:5",
-        "200 ml em 1 L"
-      ]
-    ],
-    "app": "Aplicar na mancha, aguardar 5 a 15 minutos e lavar normalmente.",
+    "dil": [],
+    "app": "Não aplicar com base nesta referência antes da orientação técnica.",
     "caut": [
       "Não usar em seda e lã sem teste",
       "Cuidado com tecidos coloridos",
@@ -335,9 +319,10 @@ const AP_LF_0=[
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–6/L; revenda R$ 6–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
       "revision": "2026-12-17-r1",
-      "status": "reference",
-      "quality": "Especificar ativo removedor, compatibilidade de tecido e estabilidade; distinguir manchas oxidáveis de gordura. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–6/L; revenda R$ 6–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "status": "restricted",
+      "quality": "Especificar ativo removedor, compatibilidade de tecido e estabilidade; distinguir manchas oxidáveis de gordura. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto. Percarbonato em base aquosa pode se decompor com liberação de gás; confirmar sistema oxidante, estabilidade e embalagem. Não envasar nem fabricar a partir desta referência.",
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–6/L; revenda R$ 6–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "batch": "Escala e processo a confirmar."
     }
   },
   {
@@ -398,25 +383,10 @@ const AP_LF_0=[
       ]
     ],
     "prep": [
-      "Água no tanque.",
-      "Adicione o EDTA e o estabilizante de peróxido.",
-      "Adicione a água oxigenada 35% lentamente (EPI: luvas e óculos).",
-      "Ajuste o pH para 3,0–4,0 com ácido fosfórico/cítrico (peróxido é estável em meio ácido).",
-      "Fragrância resistente a oxidante e conservante; complete até 100 L."
+      "Procedimento reservado à revisão técnica. Consulte o suporte antes de fabricar."
     ],
-    "dil": [
-      [
-        "Uso normal",
-        "1:10",
-        "100 ml em 1 L"
-      ],
-      [
-        "Manchas difíceis",
-        "1:5",
-        "200 ml em 1 L"
-      ]
-    ],
-    "app": "Adicionar na lavagem junto com o sabão ou usar como pré-tratamento.",
+    "dil": [],
+    "app": "Não aplicar com base nesta referência antes da orientação técnica.",
     "caut": [
       "NUNCA misturar com cloro — reação perigosa",
       "Guardar em local fresco e escuro",
@@ -433,9 +403,10 @@ const AP_LF_0=[
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–6/L; revenda R$ 6–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
       "revision": "2026-12-17-r1",
-      "status": "reference",
-      "quality": "Verificar estabilidade do oxidante, embalagem e compatibilidade; não misturar com clorados ou outros produtos. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–6/L; revenda R$ 6–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "status": "restricted",
+      "quality": "Verificar estabilidade do oxidante, embalagem e compatibilidade; não misturar com clorados ou outros produtos. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto. O balanço de quantidades de referência não fecha o lote nominal; confirmar composição, estabilidade do peróxido e embalagem antes de produzir.",
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 2–6/L; revenda R$ 6–18/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "batch": "Escala e processo a confirmar."
     }
   },
   {
@@ -921,21 +892,10 @@ const AP_LF_0=[
       ]
     ],
     "prep": [
-      "Adicione 62 L de água",
-      "Adicione ácido cítrico lentamente",
-      "Adicione o ácido lático",
-      "Adicione tensoativos e hidrotropo",
-      "Acrescente conservante e fragrância",
-      "Complete até 100 L"
+      "Procedimento reservado à revisão técnica. Consulte o suporte antes de fabricar."
     ],
-    "dil": [
-      [
-        "Uso direto",
-        "Puro",
-        "Aplicar nas superfícies"
-      ]
-    ],
-    "app": "Aplicar, aguardar 2 a 5 minutos e enxaguar. Para calcário intenso, aguardar até 10 minutos.",
+    "dil": [],
+    "app": "Não aplicar com base nesta referência antes da orientação técnica.",
     "caut": [
       "NUNCA misturar com cloro ou alcalinos — gases tóxicos",
       "Não usar em mármore",
@@ -953,9 +913,10 @@ const AP_LF_0=[
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
       "revision": "2026-12-17-r1",
-      "status": "reference",
-      "quality": "Definir finalidade limpadora e materiais compatíveis; não alegar desinfecção sem comprovação. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "status": "restricted",
+      "quality": "Definir finalidade limpadora e materiais compatíveis; não alegar desinfecção sem comprovação. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto. Há divergência entre a composição e a sequência de preparo; confirmar a finalidade do produto e a compatibilidade dos ativos antes de produzir.",
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "batch": "Escala e processo a confirmar."
     }
   },
   {
@@ -1021,31 +982,10 @@ const AP_LF_0=[
       ]
     ],
     "prep": [
-      "Adicione 65 L de água",
-      "Dissolva o ácido cítrico completamente",
-      "Dissolva o ácido sulfâmico aos poucos",
-      "Adicione tensoativo e hidrotropo",
-      "Acrescente conservante e fragrância",
-      "Complete até 100 L"
+      "Procedimento reservado à revisão técnica. Consulte o suporte antes de fabricar."
     ],
-    "dil": [
-      [
-        "Calcário leve",
-        "1:3",
-        "330 ml em 1 L"
-      ],
-      [
-        "Calcário pesado",
-        "1:1",
-        "Diluição mínima"
-      ],
-      [
-        "Calcário extremo",
-        "Puro",
-        "Com teste"
-      ]
-    ],
-    "app": "Aplicar, aguardar 5 a 15 minutos, esfregar e enxaguar abundantemente.",
+    "dil": [],
+    "app": "Não aplicar com base nesta referência antes da orientação técnica.",
     "caut": [
       "NUNCA misturar com cloro ou alcalinos",
       "Não usar em mármore",
@@ -1063,9 +1003,10 @@ const AP_LF_0=[
     "custo": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
     "review": {
       "revision": "2026-12-17-r1",
-      "status": "reference",
-      "quality": "Avaliar remoção mineral e ataque a metais/pedras; definir pH e uso restrito. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto.",
-      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos."
+      "status": "restricted",
+      "quality": "Avaliar remoção mineral e ataque a metais/pedras; definir pH e uso restrito. Verificar homogeneidade, estabilidade, pH e viscosidade quando aplicáveis; definir critérios específicos após o piloto. Confirmar corrosividade, compatibilidade com superfícies, proteção e diluições antes de fabricar ou utilizar.",
+      "commercial": "Meta de custo de insumos e faixa indicativa de revenda da categoria: R$ 1–4/L; revenda R$ 5–15/L. Não é estimativa calculada para esta composição. Atualize na calculadora de custos.",
+      "batch": "Escala e processo a confirmar."
     }
   },
   {
