@@ -3678,34 +3678,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Coloque 65 L de água",
-      "Dissolva o metassilicato em água morna separada",
-      "Adicione o lauril lentamente",
-      "Acrescente o ácido sulfônico neutralizado",
-      "Adicione o tensoativo não iônico e o butil glicol",
-      "Coloque o hidrotropo e o alcalinizante",
-      "Corrija a cor",
-      "Complete até 100 L",
-      "Misture bem"
+      "Procedimento reservado à revisão técnica. Consulte o suporte antes de fabricar."
     ],
-    "dil": [
-      [
-        "Manutenção regular",
-        "1:50",
-        "200 ml em 10 L"
-      ],
-      [
-        "Baú encardido",
-        "1:20",
-        "500 ml em 10 L"
-      ],
-      [
-        "Sujeira pesada de estrada",
-        "1:10",
-        "1 L em 10 L"
-      ]
-    ],
-    "app": "Diluir, aplicar com pulverizador ou escova, deixar agir 2 a 5 minutos e enxaguar com pressão.",
+    "dil": [],
+    "app": "Não aplicar com base nesta referência antes da orientação técnica.",
     "caut": [
       "Testar antes em baús pintados ou com adesivos",
       "Não deixar secar",
@@ -3724,9 +3700,10 @@ const AP_AF_0=[
     "custo": "Cenário parcial de insumos: R$ 2,32–6,15/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
       "revision": "2026-12-17-r1",
-      "status": "reference",
-      "quality": "Manter como limpa-baú profissional econômico. Corrigir etapa omitida de incorporação do metassilicato; especificar alcalinizante e pH. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,32–6,15/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "status": "restricted",
+      "quality": "Manter como limpa-baú profissional econômico. Corrigir etapa omitida de incorporação do metassilicato; especificar alcalinizante e pH. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos. A sequência de referência não confirma a incorporação de todos os insumos. Confirmar procedimento completo e pH antes de produzir.",
+      "commercial": "Cenário parcial de insumos: R$ 2,32–6,15/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "batch": "Escala e processo a confirmar."
     }
   },
   {
