@@ -124,11 +124,29 @@ const AP_AF_80=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 8,15–21,26/kg, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 21–75/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Fechar balanço de 100 kg, definir água e ajuste de pH; não alegar longa vida ou compatibilidade universal sem dados. Antes da revenda: testes de corrosão e desempenho. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 8,15–21,26/kg, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 21–75/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [
+        {
+          "row": 0,
+          "name": "Monoetilenoglicol (MEG)",
+          "massKg": 92
+        },
+        {
+          "row": 1,
+          "name": "Água desmineralizada",
+          "massKg": 4
+        },
+        {
+          "row": 4,
+          "name": "Tolitriazol sódio 50%",
+          "massKg": 0.4
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -194,11 +212,13 @@ const AP_AF_80=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 0,13–0,70/kg, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–7/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Distinguir percentual de concentrado do percentual real de MEG; conferir densidade, ponto de congelamento e especificação do fabricante. Antes da revenda: testes de corrosão e desempenho. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 0,13–0,70/kg, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–7/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -309,11 +329,19 @@ const AP_AF_80=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 0,39–2,35/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–9/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Definir reserva alcalina e limite de aplicação; não substituir fluido especificado pelo fabricante. Antes da revenda: testes de corrosão e desempenho. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 0,39–2,35/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–9/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [
+        {
+          "row": 3,
+          "name": "Tolitriazol sódio 50%",
+          "massKg": 0.2
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -423,11 +451,19 @@ const AP_AF_80=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 3,48–20,79/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–73/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Fechar balanço de massa e definir dosagem de uso; não confundir inibidor sem MEG com anticongelante. Antes da revenda: testes de corrosão e desempenho. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 3,48–20,79/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–73/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [
+        {
+          "row": 3,
+          "name": "Tolitriazol sódio 50%",
+          "massKg": 2
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -517,12 +553,30 @@ const AP_AF_80=[
     "frag": "Essência automotiva resistente à alcalinidade",
     "cor": "Líquido roxo intenso e homogêneo.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "pilot",
       "quality": "Preservar cor roxa e pH alcalino. Comparar base econômica com LAS/SLES, reduzindo redundância e validando viscosidade e detergência. Não prometer equivalência ao concorrente. Meta pH 9,2–10,0; viscosidade inicial 1.000–2.000 cP, a validar. Não aplicar em alumínio sem compatibilidade comprovada.",
       "commercial": "Cenário parcial de insumos: R$ 2,02–4,53/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–16/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "100 kg (base técnica); lote de teste de 5 kg. A conversão para litros depende da densidade real do insumo e do produto.",
-      "unitPending": true
+      "unitPending": true,
+      "density": [
+        {
+          "row": 1,
+          "name": "LAS 40% pré-neutralizado",
+          "massKg": 10
+        },
+        {
+          "row": 3,
+          "name": "Cocoamidopropil betaína 30%",
+          "massKg": 2
+        },
+        {
+          "row": 4,
+          "name": "Álcool graxo etoxilado 7 EO",
+          "massKg": 1.5
+        }
+      ],
+      "approval": "pending"
     },
     "custo": "Cenário parcial de insumos: R$ 2,02–4,53/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–16/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer."
@@ -652,10 +706,13 @@ const AP_AF_80=[
     "frag": "Essência automotiva resistente à alcalinidade",
     "cor": "Líquido incolor a levemente amarelado.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Manter premium como linha separada; comparar retirada de um tensoativo, verificar custo e compatibilidade com inox. Não garantir ausência de manchas. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 3,62–7,98/L, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–28/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 3,62–7,98/L, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–28/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     },
     "custo": "Cenário parcial de insumos: R$ 3,62–7,98/L, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–28/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda."
@@ -731,12 +788,35 @@ const AP_AF_80=[
     "frag": "Suave e agradável; essência automotiva resistente ao meio ácido.",
     "cor": "Líquido roxo intenso e homogêneo.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "pilot",
       "quality": "Preservar cor roxa, base cítrica sem HF e pH próximo de 3. Validar tamponamento, xantana, remoção mineral e compatibilidade; não prometer equivalência a desincrustante forte. Meta pH 2,8–3,2, cor roxa, 1.000–2.000 cP a validar. Sem HF. Não equivale automaticamente a desincrustante de ácido forte; não misturar com alcalinos ou clorados.",
       "commercial": "Cenário parcial de insumos: R$ 2,23–4,81/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–17/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "100 kg (base técnica); lote de teste de 5 kg. A conversão para litros depende da densidade real do insumo e do produto.",
-      "unitPending": true
+      "unitPending": true,
+      "density": [
+        {
+          "row": 3,
+          "name": "AOS 40%",
+          "massKg": 10
+        },
+        {
+          "row": 4,
+          "name": "Cocoamidopropil betaína 30%",
+          "massKg": 2
+        },
+        {
+          "row": 5,
+          "name": "Álcool graxo etoxilado 7 EO",
+          "massKg": 1.5
+        },
+        {
+          "row": 7,
+          "name": "Propilenoglicol",
+          "massKg": 1
+        }
+      ],
+      "approval": "pending"
     },
     "custo": "Cenário parcial de insumos: R$ 2,23–4,81/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–17/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer."
