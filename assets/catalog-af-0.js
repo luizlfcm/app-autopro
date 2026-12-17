@@ -73,12 +73,30 @@ const AP_AF_0=[
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer.",
     "custo": "Cenário parcial de insumos: R$ 1,44–3,78/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–14/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "pilot",
       "quality": "Reduzir redundância de tensoativos; comparar a base sem amida com a original. Levantar curva de sal após fragrância. Meta inicial: 800–1.500 cP a 25 °C (método a definir), pH 6,5–7,5; espuma e enxágue comparados ao original.",
       "commercial": "Cenário parcial de insumos: R$ 1,44–3,78/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–14/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "100 kg (base técnica); lote de teste de 5 kg. A conversão para litros depende da densidade real do insumo e do produto.",
-      "unitPending": true
+      "unitPending": true,
+      "density": [
+        {
+          "row": 1,
+          "name": "Lauril éter sulfato de sódio 27%",
+          "massKg": 15
+        },
+        {
+          "row": 2,
+          "name": "Cocoamidopropil betaína 30%",
+          "massKg": 3
+        },
+        {
+          "row": 3,
+          "name": "Fragrância compatível",
+          "massKg": 0.15
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -191,10 +209,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,97–8,28/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Comparar versão com uma única emulsão de carnaúba não iônica. Exigir teor de sólidos e compatibilidade com aniônicos; verificar manchas após secagem. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,97–8,28/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,97–8,28/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -268,12 +289,35 @@ const AP_AF_0=[
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer.",
     "custo": "Cenário parcial de insumos: R$ 2,15–5,48/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–20/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "pilot",
       "quality": "Substituir o espessante indefinido por ajuste experimental com sal, sem assumir que a espuma no canhão comprova limpeza. Comparar espuma e enxágue em água dura. Meta de pH 6,5–8,0; viscosidade compatível com dosador; espuma no canhão não comprova sozinha detergência.",
       "commercial": "Cenário parcial de insumos: R$ 2,15–5,48/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–20/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "100 kg (base técnica); lote de teste de 5 kg. A conversão para litros depende da densidade real do insumo e do produto.",
-      "unitPending": true
+      "unitPending": true,
+      "density": [
+        {
+          "row": 1,
+          "name": "Lauril éter sulfato de sódio 27%",
+          "massKg": 20
+        },
+        {
+          "row": 2,
+          "name": "Cocoamidopropil betaína 30%",
+          "massKg": 4
+        },
+        {
+          "row": 3,
+          "name": "LAS 40% pré-neutralizado",
+          "massKg": 3
+        },
+        {
+          "row": 4,
+          "name": "Fragrância compatível",
+          "massKg": 0.15
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -381,10 +425,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,52–7,09/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Definir lubrificante e teor de sólidos da cera. Medir arraste e risco de microriscos; restringir a poeira leve. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,52–7,09/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,52–7,09/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -446,12 +493,25 @@ const AP_AF_0=[
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer.",
     "custo": "Cenário parcial de insumos: R$ 0,56–1,58/kg, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–7/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "pilot",
       "quality": "Reduzir tensoativo e eliminar hidrotropo se a solução permanecer límpida. Avaliar resíduo no vidro e compatibilidade com películas. Líquido fluido e límpido, sem resíduos após secagem. Avaliar pH próximo da neutralidade e classificação de inflamabilidade da mistura.",
       "commercial": "Cenário parcial de insumos: R$ 0,56–1,58/kg, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–7/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "100 kg (base técnica); lote de teste de 5 kg. A conversão para litros depende da densidade real do insumo e do produto.",
-      "unitPending": true
+      "unitPending": true,
+      "density": [
+        {
+          "row": 1,
+          "name": "Álcool isopropílico 99%",
+          "massKg": 5
+        },
+        {
+          "row": 2,
+          "name": "Álcool graxo etoxilado 7 EO, grau detergente",
+          "massKg": 0.1
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -567,10 +627,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,12–5,79/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–21/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Especificar alcalinizante, sequestrante e não iônico. Comparar remoção de insetos sem dano a verniz, plástico e borracha. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,12–5,79/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–21/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,12–5,79/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–21/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -648,10 +711,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Produto alcalino forte — luvas e óculos obrigatórios",
       "Não aplicar em alumínio sem teste",
@@ -670,11 +733,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 2,54–7,00/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Formulação cáustica: não liberar a iniciantes sem avaliação da corrosividade, reserva alcalina, temperatura de processo e aplicação. Avaliar alternativa moderada, sem alegar segurança em alumínio. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 2,54–7,00/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -786,10 +851,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 4,31–11,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–39/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Definir d-limoneno e seu teor, não iônico e hidrotropo. Verificar solubilização, inflamabilidade e compatibilidade; testar redução de solventes. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 4,31–11,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–39/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 4,31–11,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–39/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -858,10 +926,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "NUNCA aplicar em motor quente",
       "Proteger sensores, fusíveis e alternador",
@@ -878,11 +946,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 2,81–7,55/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–27/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Conferir concentração de soda e tipo de metassilicato. Restringir a superfícies compatíveis; avaliar versão menos agressiva e custo por aplicação. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 2,81–7,55/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–27/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -969,11 +1039,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 2,53–6,27/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Não tratar silicato e amina como inibidores intercambiáveis. Avaliar ataque a alumínio e substituir alegação absoluta de segurança por uso restrito. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 2,53–6,27/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -1087,10 +1159,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,23–6,20/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Definir alcalinizante e hidrotropo; comparar detergência com menor teor de solvente. Verificar pintura e peças sensíveis. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,23–6,20/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,23–6,20/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -1159,12 +1234,25 @@ const AP_AF_0=[
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer.",
     "custo": "Cenário parcial de insumos: R$ 1,97–4,30/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–16/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "pilot",
       "quality": "Reduzir teor de silicone para versão econômica de brilho moderado; controlar transferência, secagem, chuva e separação. Brilho moderado, não oleoso; pH e viscosidade definidos pela compatibilidade do silicone adquirido. Comparar com original a 18 L.",
       "commercial": "Cenário parcial de insumos: R$ 1,97–4,30/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–16/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "100 kg (base técnica); lote de teste de 5 kg. A conversão para litros depende da densidade real do insumo e do produto.",
-      "unitPending": true
+      "unitPending": true,
+      "density": [
+        {
+          "row": 1,
+          "name": "Emulsão aquosa não iônica de silicone 60%, grau automotivo",
+          "massKg": 8
+        },
+        {
+          "row": 2,
+          "name": "Glicerina",
+          "massKg": 1
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -1233,12 +1321,25 @@ const AP_AF_0=[
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer.",
     "custo": "Cenário parcial de insumos: R$ 3,04–6,60/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–24/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "pilot",
       "quality": "Definir tipo de gelificante: HEC não exige neutralização; carbômero pode exigir. Não usar a mesma sequência para ambos. Testar base HEC com silicone compatível. Meta de consistência gel sem sinérese; pH e viscosidade numéricos após escolher a emulsão e o grau de HEC.",
       "commercial": "Cenário parcial de insumos: R$ 3,04–6,60/kg, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–24/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "100 kg (base técnica); lote de teste de 5 kg. A conversão para litros depende da densidade real do insumo e do produto.",
-      "unitPending": true
+      "unitPending": true,
+      "density": [
+        {
+          "row": 1,
+          "name": "Emulsão não iônica de silicone 60%, grau automotivo",
+          "massKg": 12
+        },
+        {
+          "row": 2,
+          "name": "Glicerina",
+          "massKg": 2
+        }
+      ],
+      "approval": "pending"
     }
   },
   {
@@ -1347,10 +1448,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 6,54–16,18/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–57/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Comparar uma emulsão de silicone e uma resina, evitando duplicidade de silicones. Medir uniformidade, toque e resistência à água. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 6,54–16,18/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–57/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 6,54–16,18/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–57/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -1464,10 +1568,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 5,03–15,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 13–53/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Comparar carnaúba isolada com combinação atual; exigir sólidos e carga iônica de cada emulsão, verificar remoção e ausência de manchas. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 5,03–15,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 13–53/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 5,03–15,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 13–53/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -1580,10 +1687,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,82–8,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Especificar polímero e emulsões; comparar retirada de um dos formadores de filme. Verificar marcas e facilidade de polimento. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,82–8,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,82–8,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -1701,10 +1811,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 1,89–4,92/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–18/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Separar função limpeza da função brilho; testar versão sem silicone para acabamento natural e menor resíduo. Não usar em comandos que exijam aderência. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 1,89–4,92/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–18/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 1,89–4,92/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–18/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -1834,10 +1947,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 1,87–5,27/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Reduzir espuma residual; especificar EDTA e neutralizador. Testar extração, enxágue e secagem em tecido claro. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 1,87–5,27/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 1,87–5,27/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -1955,10 +2071,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 1,45–3,97/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–14/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Testar menor carga de solvente; verificar desbotamento e ressecamento em couro revestido. Não extrapolar a camurça. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 1,45–3,97/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–14/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 1,45–3,97/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–14/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2062,10 +2181,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,03–6,02/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Não alegar desinfecção. Definir neutralizador e compatibilidade; testar resíduo e odor após secagem. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,03–6,02/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,03–6,02/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2169,10 +2291,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 3,60–10,30/L, 0 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–37/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Não prometer desinfecção nem pulverizar indiscriminadamente em dutos/eletrônica. Definir modo de aplicação e avaliar ventilação e resíduos. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 3,60–10,30/L, 0 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–37/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 3,60–10,30/L, 0 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–37/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2267,10 +2392,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 3,91–10,76/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–38/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Especificar graduação alcoólica e solubilidade da essência. Comparar transparência e persistência; verificar inflamabilidade. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 3,91–10,76/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–38/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 3,91–10,76/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–38/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2375,10 +2503,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 5,29–14,54/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 14–51/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Definir um gelificante e neutralizante, sem tratá-los como equivalentes. Testar sinérese, liberação de aroma e resistência térmica. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 5,29–14,54/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 14–51/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 5,29–14,54/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 14–51/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2486,10 +2617,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 4,05–11,69/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–41/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Identificar ativo neutralizador e dosagem de ficha técnica; verificar neutralização real versus mascaramento. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 4,05–11,69/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–41/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 4,05–11,69/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–41/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2585,10 +2719,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 6,45–18,86/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–67/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Definir álcool e solubilizante, reduzir essência por teste de desempenho. Verificar inflamabilidade e compatibilidade de embalagem. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 6,45–18,86/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–67/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 6,45–18,86/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–67/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2705,10 +2842,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,74–7,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Preferir LAS pré-neutralizado de teor declarado; comparar menor solvente e retirada de amida. Validar pintura e enxágue. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,74–7,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,74–7,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -2785,10 +2925,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Controlar o pH durante a neutralização",
       "Não aplicar em alumínio sensível",
@@ -2805,11 +2945,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 3,38–8,38/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–30/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Não liberar neutralização de ácido sulfônico a iniciantes sem procedimento aprovado e controles de reação; avaliar LAS pronto como alternativa. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 3,38–8,38/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–30/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -2922,10 +3064,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,87–7,33/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–26/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Comparar LAS e SLES com ativos declarados, retirar amida se mantiver viscosidade. Definir tipo de EDTA. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,87–7,33/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–26/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,87–7,33/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–26/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -3050,10 +3195,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,49–6,71/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Especificar AE-7 e alcalinizante; testar versão de menor solvente, sem resíduo em superfícies internas. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,49–6,71/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,49–6,71/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -3173,10 +3321,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,52–6,78/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Definir pH de trabalho e tipo de metassilicato; demonstrar remoção em tecidos e ausência de resíduo antes de chamar flotador. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,52–6,78/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,52–6,78/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -3282,10 +3433,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 1,70–4,84/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–17/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Limitar espuma e resíduo; especificar álcool e umectante. Testar borracha, reservatório e jatos; não alegar anticongelamento sem dado. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 1,70–4,84/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–17/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 1,70–4,84/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–17/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -3373,11 +3527,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 12,56–37,89/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 32–133/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Mistura de solventes: avaliar inflamabilidade, ventilação e ataque a plásticos/verniz. Não liberar para aplicação irrestrita. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 12,56–37,89/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 32–133/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -3490,10 +3646,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 1,89–5,23/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Especificar ácido e concentração; avaliar manchas minerais em vidro versus pintura. Não confundir com descontaminação férrica. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 1,89–5,23/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 1,89–5,23/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -3601,10 +3760,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 1,94–5,67/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–20/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Definir quelante e ácido; comprovar tipo de contaminante removido. Não prometer remoção de ferro sem evidência. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 1,94–5,67/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–20/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 1,94–5,67/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–20/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -3699,11 +3861,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,32–6,15/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Manter como limpa-baú profissional econômico. Corrigir etapa omitida de incorporação do metassilicato; especificar alcalinizante e pH. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos. A sequência de referência não confirma a incorporação de todos os insumos. Confirmar procedimento completo e pH antes de produzir.",
       "commercial": "Cenário parcial de insumos: R$ 2,32–6,15/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e processo a confirmar."
+      "batch": "Escala e processo a confirmar.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -3778,10 +3942,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Evitar contato com alumínio e pintura delicada sem teste",
       "Não aplicar em motor quente",
@@ -3798,11 +3962,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 2,65–7,14/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Rever soda, metassilicato, não iônico e solvente. Avaliar corrosividade e restrições em alumínio. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 2,65–7,14/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -3873,10 +4039,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Evitar alumínio polido e cromados sem teste",
       "Não deixar secar",
@@ -3892,11 +4058,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 2,48–6,91/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Alcalinidade alta; comparar com desengraxante pesado para reduzir duplicidade. Validar chassis e enxágue. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 2,48–6,91/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -4008,10 +4176,13 @@ const AP_AF_0=[
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda.",
     "custo": "Cenário parcial de insumos: R$ 2,15–6,51/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–23/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "reference",
       "quality": "Especificar dispersante e verificar remoção de lama mineral; não aumentar alcalinidade apenas para obter espuma. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
-      "commercial": "Cenário parcial de insumos: R$ 2,15–6,51/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–23/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos."
+      "commercial": "Cenário parcial de insumos: R$ 2,15–6,51/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–23/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
+      "density": [],
+      "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
+      "approval": "pending"
     }
   },
   {
@@ -4082,10 +4253,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Sinalizar a área — piso pode ficar escorregadio",
       "Usar luvas",
@@ -4101,11 +4272,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 2,77–7,59/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–27/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Testar piso oleoso, enxágue e risco de escorregamento. Especificar alcalinidade e separar uso em pisos de uso em veículos. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 2,77–7,59/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–27/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   },
   {
@@ -4179,10 +4352,10 @@ const AP_AF_0=[
       ]
     ],
     "prep": [
-      "Procedimento de fabricação reservado à revisão técnica. Consulte o suporte antes de produzir."
+      "Procedimento reservado à revisão técnica. Não fabricar a partir desta referência."
     ],
     "dil": [],
-    "app": "Aplicação e diluição precisam ser confirmadas pelo responsável técnico antes de fabricar ou utilizar esta referência.",
+    "app": "Aguardar orientação técnica para aplicação e diluição.",
     "caut": [
       "Não usar em alumínio polido sem teste",
       "Não deixar secar",
@@ -4199,11 +4372,13 @@ const AP_AF_0=[
     "venda": "Estimativa comercial de referência, não uma garantia de rendimento ou desempenho.",
     "custo": "Cenário parcial de insumos: R$ 2,55–6,89/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "review": {
-      "revision": "2026-12-17-r1",
+      "revision": "2026-12-17-r2",
       "status": "restricted",
       "quality": "Validar remoção de fuligem e compatibilidade com pintura; comparar menor alcalinidade e custo por lavagem. Definir faixa de pH quando aplicável, aspecto, viscosidade adequada ao uso e estabilidade após pequeno lote; não atribuir valores não medidos.",
       "commercial": "Cenário parcial de insumos: R$ 2,55–6,89/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
-      "batch": "Escala e condições de produção a confirmar com o responsável técnico."
+      "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
+      "density": [],
+      "approval": "pending"
     }
   }
 ];
