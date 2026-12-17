@@ -1294,7 +1294,7 @@ document.addEventListener('DOMContentLoaded',init);
 (function(){
   var CLUBE='';
   try{(window._apCommunity||(window._apCommunity=fetch('https://pagamento.luverisgroup.com.br/api/comunidade').then(function(r){return r.ok?r.json():null}))).then(function(d){if(d&&d.url)CLUBE=d.url}).catch(function(){})}catch(e){}
-  var enviados=0;
+  
   function g(n){try{return (0,eval)('typeof '+n+"!=='undefined'?"+n+':null')}catch(e){return null}}
   function buscaNome(){try{var em=localStorage.getItem('fap_email');if(!em||em==='admin@fap.com')return;var s=JSON.parse(localStorage.getItem('joao_nome')||'null');if(s&&s.e===em)return;
     fetch('/api/login?email='+encodeURIComponent(em),{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){if(d&&d.success)localStorage.setItem('joao_nome',JSON.stringify({e:em,n:d.nome||''}))}).catch(function(){})}catch(e){}}
@@ -1348,7 +1348,10 @@ document.addEventListener('DOMContentLoaded',init);
       }
       function issue(q){var c=current();return {text:"Posso ajudar a identificar o próximo passo, sem sugerir correções químicas às cegas. Anote a fórmula, tamanho do lote, insumos e suas concentrações, pH e o resultado observado. Não comercialize um lote com alteração inesperada.",btns:[action("Abrir solução de problemas","v3help",c.item?.id),wa(q)],chips:["Lote de teste","Buscar uma fórmula"]}}
       motor.ask=function(q){
-        var n=norm(q),c=current();
+        var n=norm(q),c=current(),st=g("S")||{};
+        if(c.item&&/^(auto-form|limp-form)$/.test(st.view||""))motor.ctx.formula={kind:c.scope,id:c.item.id};
+        if(c.item&&/^(ingredientes( e quantidades)?|modo de preparo|preparo|cuidados|diluicao|como aplicar|quanto custa fabricar|erros comuns)$/.test(n))return motor.showFormula(c.scope,c.item.id);
+        if(/^(minha formula|ficha atual|abrir formula atual)$/.test(n)&&c.item)return motor.showFormula(c.scope,c.item.id);
         if(/^(buscar (uma )?formula|formulas|receitas|categorias|quais categorias|catalogo|trocar curso)$/.test(n))return courses();
         if(/^(falar com (o )?joao|suporte humano|atendimento humano|falar com atendente|whatsapp|contato)$/.test(n))return {text:"Vou direcionar você ao João. Ao tocar no botão, a mensagem será aberta no WhatsApp para você revisar e enviar.",btns:[wa(q)]};
         if(/^(minha primeira fabrica|por onde comeco|sou iniciante)$/.test(n))return {text:"Comece pela jornada guiada: escolha seu curso e organize seu primeiro lote.",btns:[action("Minha Primeira Fábrica","v3journey")]};
@@ -1358,12 +1361,12 @@ document.addEventListener('DOMContentLoaded',init);
         if(/(solucao de problemas|ficou ralo|afinou|nao engrossou|separou|talhou|ficou turvo|grumos|pouca espuma|muita espuma|nao deu certo|ph fora|ph muito|corrigir o ph|ajustar ph|neutralizar|substitu|trocar insumo|trocar ingrediente|como engrossar|como baixar o ph|como subir o ph)/.test(n))return issue(q);
         if(/^(lote de teste|lote pequeno|como fazer lote pequeno|regra de tres)$/.test(n))return {text:guide.lote[0]+" Insumos semelhantes podem variar em pureza, concentração, teor ativo e densidade.",btns:c.item?[action("Planejar esta fórmula","v3plan",c.item.id),wa(q)]:[action("Minha biblioteca","home")],chips:["Buscar uma fórmula","Conversor L/kg"]};
         var ans=ask(q);
-        if(ans?.src?.startsWith("gloss")){var name=motor.ctx.gloss||"Insumo";return {text:"**"+name+"**\n\nConsulte a descrição no glossário. Dosagem, substituição e compatibilidade devem seguir a ficha aprovada e as especificações do fornecedor. Não use uma faixa genérica como instrução de fabricação.",btns:[action("Abrir glossário","gloss"),wa(q)],chips:["Fornecedores","Buscar uma fórmula"]}}
+        if(ans?.src?.startsWith("gloss")){var name=motor.ctx.gloss||"Insumo",entry=(g("GL")||[]).find(function(x){return x[0]===name}),role=entry&&entry[2]?String(entry[2]).slice(0,400):"";return {text:"**"+name+"**\n\n"+(role?"Função descrita no glossário: "+role+"\n\n":"Consulte a descrição no glossário. ")+" Dosagem, substituição e compatibilidade devem seguir a ficha aprovada e as especificações do fornecedor. Não use uma faixa genérica como instrução de fabricação.",btns:[action("Abrir glossário","gloss"),wa(q)],chips:["Fornecedores","Buscar uma fórmula"]}}
         if(ans?.unk)return {text:"Não encontrei uma resposta suficientemente clara no conteúdo do curso. Você pode escolher um assunto ou falar com o João.",btns:[wa(q)],chips:["Buscar uma fórmula","Solução de problemas","Glossário de insumos","Como instalar o app"]};
         return ans
       };
       motor.menu=function(k){if(k==="formulas")return courses();return menu(k)};
-      motor.abertura=function(){return {text:"Olá! Sou o **Joãozinho**, assistente de respostas programadas do curso, sem IA. Posso ajudar a encontrar fórmulas, usar as ferramentas e encaminhar dúvidas ao João. Escolha um assunto ou escreva sua pergunta.",chips:["Buscar uma fórmula","Solução de problemas","Minha primeira fábrica","Calculadora de custos","Como instalar o app","Falar com o João"]}};
+      motor.abertura=function(){var c=current();return {text:"Olá! Sou o **Joãozinho**, assistente de respostas programadas do curso, sem IA. Posso ajudar a encontrar fórmulas, usar as ferramentas e encaminhar dúvidas ao João."+(c.item?"\n\nVi que você está consultando **"+c.item.title+"**.":"")+" Escolha um assunto ou escreva sua pergunta.",chips:["Buscar uma fórmula","Solução de problemas","Minha primeira fábrica","Calculadora de custos","Como instalar o app","Falar com o João"]}};
       return motor
     };
     buscaNome();
