@@ -96,7 +96,7 @@ const AP_AF_0=[
           "massKg": 0.15
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -215,7 +215,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,97–8,28/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -317,7 +317,7 @@ const AP_AF_0=[
           "massKg": 0.15
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -431,7 +431,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,52–7,09/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -511,7 +511,7 @@ const AP_AF_0=[
           "massKg": 0.1
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -633,7 +633,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,12–5,79/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–21/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -739,7 +739,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,54–7,00/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -857,7 +857,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 4,31–11,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–39/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -952,7 +952,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,81–7,55/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–27/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1045,7 +1045,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,53–6,27/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1165,7 +1165,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,23–6,20/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1252,7 +1252,7 @@ const AP_AF_0=[
           "massKg": 1
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1339,7 +1339,7 @@ const AP_AF_0=[
           "massKg": 2
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1454,7 +1454,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 6,54–16,18/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–57/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1574,7 +1574,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 5,03–15,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 13–53/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1693,7 +1693,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,82–8,12/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–29/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1817,7 +1817,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 1,89–4,92/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–18/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -1953,7 +1953,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 1,87–5,27/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2077,7 +2077,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 1,45–3,97/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–14/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2187,7 +2187,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,03–6,02/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2297,7 +2297,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 3,60–10,30/L, 0 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–37/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2398,7 +2398,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 3,91–10,76/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–38/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2509,7 +2509,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 5,29–14,54/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 14–51/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2623,7 +2623,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 4,05–11,69/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 11–41/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2725,7 +2725,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 6,45–18,86/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 17–67/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2848,7 +2848,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,74–7,06/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -2951,7 +2951,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 3,38–8,38/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 9–30/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3070,7 +3070,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,87–7,33/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 8–26/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3201,7 +3201,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,49–6,71/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3327,7 +3327,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,52–6,78/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–24/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3439,7 +3439,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 1,70–4,84/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–17/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3533,7 +3533,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 12,56–37,89/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 32–133/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3652,7 +3652,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 1,89–5,23/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–19/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3766,7 +3766,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 1,94–5,67/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–20/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3867,7 +3867,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,32–6,15/L, 2 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–22/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e processo a confirmar.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -3968,7 +3968,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,65–7,14/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -4064,7 +4064,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,48–6,91/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -4182,7 +4182,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,15–6,51/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–23/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -4278,7 +4278,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,77–7,59/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–27/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -4378,7 +4378,7 @@ const AP_AF_0=[
       "commercial": "Cenário parcial de insumos: R$ 2,55–6,89/L, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 7–25/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   }
 ];
