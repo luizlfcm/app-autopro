@@ -146,7 +146,7 @@ const AP_AF_80=[
           "massKg": 0.4
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -218,7 +218,7 @@ const AP_AF_80=[
       "commercial": "Cenário parcial de insumos: R$ 0,13–0,70/kg, 1 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 5–7/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "batch": "Escala e condições de produção a confirmar com o responsável técnico.",
       "density": [],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -341,7 +341,7 @@ const AP_AF_80=[
           "massKg": 0.2
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -463,7 +463,7 @@ const AP_AF_80=[
           "massKg": 2
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     }
   },
   {
@@ -576,7 +576,7 @@ const AP_AF_80=[
           "massKg": 1.5
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     },
     "custo": "Cenário parcial de insumos: R$ 2,02–4,53/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–16/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer."
@@ -712,7 +712,7 @@ const AP_AF_80=[
       "commercial": "Cenário parcial de insumos: R$ 3,62–7,98/L, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–28/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
       "density": [],
       "batch": "Confirmar rendimento e fechamento do lote com a ficha de origem.",
-      "approval": "pending"
+      "approval": "content-approved"
     },
     "custo": "Cenário parcial de insumos: R$ 3,62–7,98/L, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 10–28/L; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "venda": "Visão comercial indicativa; calcule os custos reais e confirme o desempenho antes da revenda."
@@ -816,7 +816,7 @@ const AP_AF_80=[
           "massKg": 1
         }
       ],
-      "approval": "pending"
+      "approval": "content-approved"
     },
     "custo": "Cenário parcial de insumos: R$ 2,23–4,81/kg, 3 linha(s) sem precificação definida. Sugestão inicial de revenda: R$ 6–17/kg; ajustar após cotar todos os insumos, embalagem e despesas. Consulte a calculadora de custos.",
     "venda": "Estimativa comercial preliminar; verificar desempenho e custo real antes de oferecer."
