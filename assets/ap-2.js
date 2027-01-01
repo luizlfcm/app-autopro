@@ -97,7 +97,7 @@ function openFormula(id){const x=findFormula(id);if(!x)return;const {p,f}=x;if(!
 const scalePresets=[1,5,20,50,100];
 const scaleRisk=/hipoclorito|agua sanitaria|agua oxigenada|lixivia|alvejante clorado|cloro liquido|cloro ativo|cloro granulado|dicloro|tricloro|fluoridrico|fluoreto|bifluoreto|sulfurico|muriatico|acido cloridrico|acido nitrico|acido fosforico|soda caustica|soda liquida|hidroxido de (?:sodio|potassio)|potassa caustica|peroxido|percarbonato|perborato|metanol|benzina|amonia|amoniaco|aguarras|acetona|querosene|gasolina|thinner|removedor.*piche|clorito|clorato/i;
 const scaleBlocked=new Set(); // IDs are project-specific; never inherit FDL restrictions by ID.
-const apScaleRisk=/\b(?:hcl|naoh|koh|h2o2|ddac|meg)\b|acido (?:sulfonico(?! neutralizado)|sulfamico|cloridrico|fosforico|glicolico|latico)|metassilicato|quaternario de amonio|benzalconio|monoetilenoglicol|agente oxidante|solvente (?:alifatico|glicolico|base)|butil\s*glicol|etileno glicol|etilenoglicol|dipropilenoglicol|d[- ]limoneno|desengraxante pesado|limpa[- ]bau|radiador|superconcentrado/i;
+const apScaleRisk=/\b(?:hcl|naoh|koh|h2o2|ddac|meg)\b|acido (?:sulfonico(?! neutralizado)|sulfamico|cloridrico|fosforico|glicolico|latico)|metassilicato|quaternario de amonio|benzalconio|monoetilenoglicol|agente oxidante|solvente (?:alifatico|glicolico|base)|etileno glicol|etilenoglicol|dipropilenoglicol|d[- ]limoneno|desengraxante pesado|limpa[- ]bau|radiador|superconcentrado/i;
 // The official Auto Pro template says "Fórmula para 100 Litros"; do not infer this for
 // contradictory or ambiguous fichas. Require an explicit final-yield indication in the source.
 function scaleOriginalYield(f){
@@ -121,9 +121,69 @@ const scaleFmt=(v,type)=>{
  return n.toLocaleString("pt-BR",{useGrouping:false,maximumFractionDigits:6})+" "+(type==="L"?(big?"L":"mL"):(big?"kg":"g"));
 };
 const scaleLabel=(v,type)=>v.toLocaleString("pt-BR",{useGrouping:false,maximumFractionDigits:6})+" "+type;
-const scaleQtyRe=/^(até\s+)?(\d+(?:[,.]\d+)?)\s*(ml|l|kg|g)(?:\s*(\([^)]*\)))?$/i;
+/* Preserve the original quantities and technical qualifiers. Only the numeric
+   material amounts are scaled. All numeric bounds use the same factor. */
+const scaleN='\\d+(?:[,.]\\d+)?';
+const scaleU='mililitros?|quilogramas?|litros?|gramas?|quilos?|ml|kg|l|g';
+const scaleRange=new RegExp('^('+scaleN+')\\s*(?:('+scaleU+')\\s*)?(a|até|[-–—])\\s*('+scaleN+')\\s*('+scaleU+')(?![a-z])','i');
+const scaleSingle=new RegExp('^('+scaleN+')\\s*('+scaleU+')(?![a-z])','i');
 const scaleBaseRe=/^(\d+(?:[,.]\d+)?)\s*(ml|l|kg|g)(?:\s+por lote)?$/i;
-const scaleStepRe=()=>/(?<![\d.,])\d+(?:[,.]\d+)?\s*(quilogramas?|mililitros?|gramas?|quilos?|litros?|ml|kg|l|g)\b/gi;
+const scaleStepRe=()=>new RegExp('(?<![\\d.,])'+scaleN+'\\s*(?:'+scaleU+'\\s*)?(?:a|até|[-–—])\\s*'+scaleN+'\\s*(?:'+scaleU+')\\b|(?<![\\d.,])'+scaleN+'\\s*(?:'+scaleU+')\\b','gi');
+const scaleAmbiguous=s=>/\d{1,3}\.\d{3}\b/.test(String(s));
+function scaleAmount(str){
+ if(scaleAmbiguous(str))return null;
+ const m=scaleRange.exec(str);
+ if(m){
+  const a=scaleUnit(m[2]||m[5]),b=scaleUnit(m[5]),low=scaleNum(m[1])*a.small,high=scaleNum(m[4])*b.small;
+  if(a.type!==b.type||!Number.isFinite(low)||!Number.isFinite(high)||low<0||high<=0||low>high)return null;
+  return {type:a.type,qty:low,high,sep:m[3],length:m[0].length};
+ }
+ const s=scaleSingle.exec(str);if(!s)return null;
+ const u=scaleUnit(s[2]),qty=scaleNum(s[1])*u.small;
+ if(!Number.isFinite(qty)||qty<=0)return null;
+ return {qty,high:qty,type:u.type,length:s[0].length};
+}
+function scaleAmountText(a,factor){
+ if(!a.sep)return scaleFmt(a.qty*factor,a.type);
+ // Keep both endpoints and the separator. Use the same unit when possible.
+ const lo=scaleFmt(a.qty*factor,a.type),hi=scaleFmt(a.high*factor,a.type);
+ const common=lo.split(' ').pop()===hi.split(' ').pop();
+ const sep=/^[a-zá]+$/i.test(a.sep)?' '+a.sep+' ':a.sep;
+ return (common?lo.slice(0,lo.lastIndexOf(' ')):lo)+sep+hi;
+}
+function scaleRow(name,source,base,bu){
+ const str=String(source).trim(),n=norm(name);
+ // q.s., pH, and sensory endpoints are targets, not fixed material amounts.
+ if(/^q\.\s*s\.?(?:\s+mínimo|\s*\(\s*(?:ajuste de )?pH(?:\s*\d+(?:[,.]\d+)?(?:\s*(?:a|[-–])\s*\d+(?:[,.]\d+)?)?)?\s*\)|\s+(?:p\/|para)\s+completar)?$/i.test(str)
+  ||/^(?:a gosto|algumas gotas)$/i.test(str)
+  ||(/^(?:corante|fragrancia|essencia)\b/.test(n)&&/^(?:mínimo(?: ou sem| ou opcional)?|sem corante|não usar)$/i.test(str)))return {name,source,qs:true};
+ const adjust=/^(quantidade suficiente para ajustar o pH,\s*faixa inicial de\s+)(.+)$/i.exec(str);
+ if(adjust){
+  const a=scaleAmount(adjust[2]);if(!a||!a.sep||a.length!==adjust[2].length)return null;
+  return {...a,name,source,qual:adjust[1],adjust:true};
+ }
+ const comp=/^(q\.\s*s\.\s*p\.?\s*|completar\s+)(.+)$/i.exec(str);
+ if(comp){
+  const a=scaleAmount(comp[2]);if(!a||a.sep||a.type!==bu.type||Math.abs(a.qty-base*1000)>1e-6)return null;
+  const tail=comp[2].slice(a.length).trim();
+  let approx=null;
+  if(tail){const m=/^\(\s*([~≈])\s*(.*?)\s*\)$/.exec(tail);if(!m)return null;approx=scaleAmount(m[2]);if(!approx||approx.length!==m[2].length||approx.sep||approx.type!==bu.type||approx.qty>a.qty)return null;approx.mark=m[1]}
+  return {...a,name,source,qual:comp[1],final:true,approx};
+ }
+ let qual='';let body=str;
+ const q=/^(até\s+|no máximo\s+|aproximadamente\s+|cerca de\s+|[~≈]\s*)/i.exec(body);
+ if(q){qual=q[0];body=body.slice(q[0].length)}
+ const a=scaleAmount(body);if(!a)return null;
+ const tail=body.slice(a.length).trim();
+ if(tail&&!/^(?:\([^)]*\)|,\s*conforme (?:ficha técnica|pH|ajuste de pH)|conforme (?:ficha técnica|pH|ajuste de pH))$/i.test(tail))return null;
+ if(tail&&([...tail.matchAll(scaleStepRe())].length||/\d+\s*(?:colheres?|copos?|gotas?|x[ií]caras?|unidades?)\b/i.test(tail)))return null;
+ const final=/complet|ajustar (?:o )?volume/.test(n)&&a.type===bu.type&&!a.sep&&Math.abs(a.qty-base*1000)<1e-6&&/até|complet/.test(norm(qual+' '+n));
+ return {...a,name,source,qual,tail,final};
+}
+function scaleRowText(r,factor){
+ if(r.qs)return String(r.source);
+ return (r.qual||'')+scaleAmountText(r,factor)+(r.approx?' ('+r.approx.mark+scaleAmountText(r.approx,factor)+')':r.tail?(r.tail.startsWith(',')?'':' ')+r.tail:'');
+}
 function scalePlan(f){
  if(!f||scaleBlocked.has(f.id)||!Array.isArray(f.formula)||!Array.isArray(f.prep)||!f.prep.length)return null;
  const originalYield=scaleOriginalYield(f),baseMatch=scaleBaseRe.exec(String(originalYield||"").trim());
@@ -132,18 +192,19 @@ function scalePlan(f){
  if(!Number.isFinite(base)||base<=0||base>100)return null;
  const rows=[];
  for(const [name,source] of f.formula){
-  const str=String(source).trim();
-  if(/^q\.\s*s\.?(?:\s+mínimo)?$/i.test(str)||(/^(?:corante|fragrancia|essencia)\b/.test(norm(name))&&/^(?:mínimo(?: ou sem| ou opcional)?|sem corante|não usar)$/i.test(str))){rows.push({name,source,qs:true});continue}
-  const m=scaleQtyRe.exec(str);if(!m||/\d{1,3}\.\d{3}\b/.test(str)||(m[4]&&[...m[4].matchAll(scaleStepRe())].length))return null;
-  const u=scaleUnit(m[3]),qty=scaleNum(m[2])*u.small;
-  if(!Number.isFinite(qty)||qty<=0)return null;
-  rows.push({name,source,qty,type:u.type,qual:m[1]||"",tail:m[4]||""});
+  const r=scaleRow(name,source,base,bu);if(!r)return null;
+  rows.push(r);
  }
  if(!rows.some(r=>r.qty))return null;
+ // The FDL calculator already treats an identified glycol solvent proportionally.
+ // Limit the newly eligible Auto Pro cases to explicit, predominantly aqueous
+ // batches; this is a conservative UI scope, not a claim of chemical safety.
+ const knownSolvent=rows.filter(r=>/\bbutil\s*glicol\b/.test(norm(r.name)));
+ if(knownSolvent.length&&(bu.type!=="L"||knownSolvent.some(r=>!r.qty||r.qs||r.type!=="L"||/\bou\b/.test(norm(r.name)))||knownSolvent.reduce((n,r)=>n+r.high,0)>base*100||!rows.some(r=>/^agua\b/.test(norm(r.name))&&r.type==="L"&&!r.final&&r.qty>=base*500)))return null;
  const alcohol=rows.filter(r=>/alcool (?:etilico|isopropilico)|etanol|isopropanol/.test(norm(r.name)));
  if(alcohol.length&&(bu.type!=="L"||alcohol.length!==1||alcohol.some(r=>!r.qty||r.type!=="L"||r.qty/base/1000>0.10||/ou |alta pureza/.test(norm(r.name)))||!rows.some(r=>/^agua\b/.test(norm(r.name)))))return null;
  // Reject inconsistent nominal totals rather than silently changing an original recipe.
- const sum=rows.filter(r=>r.type===bu.type&&!r.qual).reduce((n,r)=>n+r.qty,0);
+ const sum=rows.filter(r=>r.type===bu.type&&!r.final&&!r.adjust&&!/^(?:até|no máximo)/i.test(r.qual||"")).reduce((n,r)=>n+r.qty,0);
  if(sum>base*1000*1.02)return null;
  const steps=[];
  for(const source of f.prep){
@@ -151,38 +212,50 @@ function scalePlan(f){
   if(/\b(?:meio|meia|um|uma|dois|duas|tres|quatro|cinco|dez|cem)\s+(?:litros?|mililitros?|gramas?|quilos?|kg|ml)\b|\d+\s*(?:colheres?|xicaras?|copos?|gotas?|baldes?)\b/i.test(n))return null;
   const matches=[...txt.matchAll(scaleStepRe())];
   let values=[];
-  // Package capacity is not a batch quantity and must stay as originally instructed.
-  const packaging=/\b(?:envase|envasar|embale|embalar|acondicione|acondicionar)\b/.test(n)&&/\b(?:frascos?|embalagens?|garrafas?|bombonas?)\b/.test(n);
-  if(!packaging&&matches.length){
-   if(/\d+\s*(?:ml|kg|l|g)\s*\/|\d+\s*:\s*\d+|\d{1,3}\.\d{3}\b|\d+(?:[,.]\d+)?\s*(?:a|ate|[-–—/])\s*\d+(?:[,.]\d+)?\s*(?:ml|kg|l|g|litros?|quilos?|gramas?)\b/.test(n))return null;
-   const additive=/\b(?:adicione|adicionar|acrescente|acrescentar|coloque|colocar|misture|misturar|reserve|reservar|dissolva|dissolver|complete|completar|incorpore|incorporar|despeje|despejar|use|utilize|meça|meca|medir|prepare|preparar|ajuste|ajustar)\b/.test(n);
-   if(!additive)return null;
+  const packageOnly=/^\s*(?:envase|envasar|embale|embalar|acondicione|acondicionar|distribua)\b/.test(n)&&/\b(?:potes?|frascos?|embalagens?|garrafas?|bombonas?|galoes?)\b/.test(n)&&!/\b(?:adicione|acrescente|misture|complete|dissolva)\b/.test(n);
+  if(!packageOnly&&matches.length){
+   if(/\d+\s*(?:ml|kg|l|g|litros?|mililitros?|gramas?|quilos?|quilogramas?)\s*\/|\d+\s*:\s*\d+|\d{1,3}\.\d{3}\b|\d+\s+em\s+\d+\s*(?:ml|kg|l|g)\b/.test(n))return null;
+   const additive=/\b(?:adicione|adicionar|acrescente|acrescentar|coloque|colocar|misture|misturar|reserve|reservar|dissolva|dissolver|complete|completar|incorpore|incorporar|despeje|despejar|use|utilize|meça|meca|medir|prepare|preparar|ajuste|ajustar|dilua|diluida|diluido|diluir|aqueça|aqueca|aquecer|ferva|ferv(er|a)|junte|juntar|hidrate|hidratar|ral(e|ar)|pingue|pique|disperse|dispersar|pre-disperse|pré-disperse|cubra|infusao|completam|totalizando)\b/.test(n);
    for(const m of matches){
-    const nm=/^(\d+(?:[,.]\d+)?)\s*(.*)$/i.exec(m[0]),u=scaleUnit(nm[2]),q=scaleNum(nm[1])*u.small;
-    if(!Number.isFinite(q)||q<=0)return null;
-    const exact=rows.some(r=>r.type===u.type&&Math.abs(r.qty-q)<1e-6);
-    const finalQty=u.type===bu.type&&Math.abs(q-base*1000)<1e-6&&/complet|volume|rendimento/.test(n);
-    // Initial portion of the explicitly listed water is a separate, proportional operation.
-    const water=/\bagua\b/.test(n)&&rows.some(r=>r.type===u.type&&/^agua\b/.test(norm(r.name))&&r.qty>=q)&&/adicione|adicionar|coloque|colocar|reserve|reservar|acrescente|acrescentar/.test(n);
-    if(!exact&&!finalQty&&!water)return null;
-    values.push({index:m.index,length:m[0].length,qty:q,type:u.type});
+    const a=scaleAmount(m[0]);if(!a||a.length!==m[0].length)return null;
+    // Container/packaging capacity is not an ingredient dose.
+    const left=norm(txt.slice(Math.max(0,m.index-65),m.index)),right=norm(txt.slice(m.index+m[0].length,m.index+m[0].length+60));
+    const segment=norm(txt.slice(0,m.index).split(/[.!?;](?=\s|$)/).pop());
+    const packagingSegment=/\b(?:envase|envasar|embale|embalar|acondicione|acondicionar|distribua)\b/.test(segment)&&!/\b(?:adicione|acrescente|misture|dissolva|complete|dilua)\b/.test(segment);
+    const container=/(?:pote|gal[aã]o|garraf[aã]o|balde|tambor|frasco|garrafa|bombona|refil|embalagem|recipiente)(?:s|oes)?\s+(?:de|com capacidade de|para)\s*$/.test(left);
+    if(container||packagingSegment||(/\b(?:envase|embale|acondicione|rotule)\b/.test(left)&&/^(?:[,.;)]|ou\s|e\s|cada\b|previamente\b)/.test(right)))continue;
+    if(!additive)return null;
+    const exact=rows.some(r=>!r.qs&&r.type===a.type&&Math.abs(r.qty-a.qty)<1e-6&&Math.abs(r.high-a.high)<1e-6);
+    const finalQty=a.type===bu.type&&!a.sep&&Math.abs(a.qty-base*1000)<1e-6&&/complet|volume|rendimento/.test(n);
+    const waterContext=/^(?:d[aeo]\s+|de\s+)?(?:essa\s+|dessa\s+)?agua\b/.test(right)||/\bagua(?:\s+(?:morna|fria|filtrada|deionizada|restante|destilada|do tanque|da formula))*\s*\(?\s*$/.test(left);
+    const water=waterContext&&rows.some(r=>r.type===a.type&&/^agua\b/.test(norm(r.name))&&r.high>=a.high&&!r.final);
+    // Explicit partial additions of a named ingredient, not a substitution.
+    const partial=rows.some(r=>{
+     if(r.qs||r.final||r.type!==a.type||r.high<a.high)return false;
+     const nm=norm(r.name).replace(/\s*\([^)]*\)\s*/g,' ').replace(/\b\d+(?:[,.]\d+)?\s*%/g,'').trim();
+     if(nm.length<4)return false;
+     const words=nm.split(/\s+/).slice(0,2).join(' ');
+     return left.endsWith(nm+' (')||left.endsWith(nm)||right.startsWith('de '+nm)||right.startsWith('do '+nm)||right.startsWith('da '+nm)||(words.length>=6&&(right.startsWith('de '+words)||left.endsWith(words+' (')));
+    });
+    if(!exact&&!finalQty&&!water&&!partial)return null;
+    values.push({...a,index:m.index,length:m[0].length});
    }
   }
   steps.push({source:txt,values});
  }
- return {base,type:bu.type,rows,steps,originalYield,flammable:/alcool (?:etilico|isopropilico)|etanol|isopropanol/.test(norm(f.formula.map(x=>x[0]).join(" ")))};
+ return {base,type:bu.type,rows,steps,originalYield,solvent:knownSolvent.length>0,flammable:/alcool (?:etilico|isopropilico)|etanol|isopropanol/.test(norm(f.formula.map(x=>x[0]).join(" ")))};
 }
 function scaledBatch(plan,target){
  if(!plan||!Number.isFinite(target)||target<=0||target>plan.base)return null;
  const isOriginal=Math.abs(target-plan.base)<1e-9;
  if(isOriginal)return {rows:plan.rows.map(r=>String(r.source)),steps:plan.steps.map(s=>s.source),original:true};
  const factor=target/plan.base;
- const quantities=[...plan.rows.filter(r=>r.qty).map(r=>r.qty),...plan.steps.flatMap(s=>s.values.map(x=>x.qty))];
+ const quantities=[...plan.rows.filter(r=>!r.qs).flatMap(r=>[r.qty,r.high,...(r.approx?[r.approx.qty]:[])]),...plan.steps.flatMap(s=>s.values.flatMap(x=>[x.qty,x.high]))].filter(q=>q>0);
  if(quantities.some(q=>q*factor<0.01))return null;
- const rows=plan.rows.map(r=>r.qs?String(r.source):(r.qual||"")+scaleFmt(r.qty*factor,r.type)+(r.tail?" "+r.tail:""));
+ const rows=plan.rows.map(r=>scaleRowText(r,factor));
  const steps=plan.steps.map(s=>{
   let out=s.source;
-  for(const x of [...s.values].reverse())out=out.slice(0,x.index)+scaleFmt(x.qty*factor,x.type)+out.slice(x.index+x.length);
+  for(const x of [...s.values].reverse())out=out.slice(0,x.index)+scaleAmountText(x,factor)+out.slice(x.index+x.length);
   return out;
  });
  return {rows,steps,original:false};
@@ -209,8 +282,8 @@ function addScalePanel(root,f){
  '<div class="ap-scale-custom"><label for="ap-scale-custom">Quantidade personalizada ('+plan.type+')</label><div><input id="ap-scale-custom" type="text" inputmode="decimal" pattern="[0-9]+([,.][0-9]+)?" value="'+plan.base.toLocaleString("pt-BR",{useGrouping:false,maximumFractionDigits:6})+'"><button type="button" data-scale-custom>Calcular</button></div></div>'+
  '<button type="button" class="ap-scale-reset" data-scale-original>Restaurar quantidade original</button>'+
  '<p class="ap-scale-status" role="status" aria-live="polite">Exibindo a receita original.</p>'+
- '<p class="ap-note">'+(plan.type==="L"&&plan.base>=5?"Comece com uma pequena amostra de 1 a 5 L.":"Comece com uma pequena amostra adequada ao produto.")+' Observe a estabilidade e a qualidade antes de produzir em escala. Use instrumentos adequados às quantidades. Dúvidas ou ajustes: fale comigo.</p>'+
- (plan.flammable?'<p class="ap-note">Respeite os cuidados dos insumos inflamáveis, mantenha distância de fontes de ignição e siga a ficha de segurança do insumo.</p>':"");
+ '<p class="ap-note">'+(plan.type==="L"&&plan.base>=5?"Comece com uma pequena amostra de 1 a 5 L.":"Comece com uma pequena amostra adequada ao produto.")+' Observe a estabilidade e a qualidade antes de produzir em escala. Use instrumentos adequados às quantidades. Dúvidas ou ajustes: fale comigo.</p>'+(plan.rows.some(r=>r.sep||r.qs||r.qual)?'<p class="ap-note">As faixas e limites são proporcionais ao lote. q.s. (quantidade suficiente), pH, cor e outros critérios de ajuste continuam conforme a ficha.</p>':'')+
+ (plan.solvent?'<p class="ap-note">Mantenha os cuidados da ficha e as orientações de segurança do fornecedor do insumo. A calculadora altera somente as quantidades proporcionais.</p>':"")+(plan.flammable?'<p class="ap-note">Respeite os cuidados dos insumos inflamáveis, mantenha distância de fontes de ignição e siga a ficha de segurança do insumo.</p>':"");
  const custom=panel.querySelector("#ap-scale-custom"),status=panel.querySelector(".ap-scale-status");
  function apply(v){
   const batch=scaledBatch(plan,v);
